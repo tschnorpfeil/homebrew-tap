@@ -1,6 +1,6 @@
 cask "pippa" do
-  version "1.7.0,1155"
-  sha256 "7cd2456fd6d25aad0503595a67c131e5dfac59c6669b768ea01d64458783ec89"
+  version "1.8.0,1156"
+  sha256 "430d50e850cb007ee4b86cef63328b469e01f7b0f8c4c6ad21adb1ba5d3ecb13"
 
   url "https://github.com/tschnorpfeil/pippa/releases/download/v#{version.csv.first}-#{version.csv.second}/Pippa-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Pippa"
